@@ -9,7 +9,7 @@ Custom songs music player for the Bomb Rush Cyberfunk phone music app. Songs loa
 
 Adds the following features!:
 <br>
-—✰ Songs are picked up live from the folder instead of pre-loaded into a stage!<br>
+—✰ Custom Songs are picked up live from the folder instead of pre-loaded into a stage!<br>
 —✰ Ability to add up to 10,000 custom songs!<br>
 —✰ A new Now Playing screen with the Artwork of your track!<br>
 —✰ Artworks in all your tracks of your playlist!<br>
