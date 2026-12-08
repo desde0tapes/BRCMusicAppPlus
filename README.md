@@ -4,3 +4,13 @@
 
 
 Custom songs music player for the Bomb Rush Cyberfunk phone music app. Songs load lazily from a live folder instead of on stage load. 
+
+<img width="368" height="527" alt="katrmkmn3ak" src="https://github.com/user-attachments/assets/1642472e-6385-4e7d-a557-e153a2edc236" />
+
+Adds the following features!:
+
+—✰ Songs are picked up live from the folder instead of pre-loaded into a stage!
+—✰ Ability to add up to 10,000 custom songs!
+—✰ A new Now Playing screen with the Artwork of your track!
+—✰ Artworks in all your tracks of your playlist!
+—✰ Ability to hide the original tracks of the game!
