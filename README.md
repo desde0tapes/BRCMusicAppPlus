@@ -19,3 +19,21 @@ Adds the following features!:
 ## REQUIREMENTS:
 
 **— Not compatible with BombRushRadio !**
+
+## INSTALL INSTRUCTIONS:
+
+Copy the BRCMusicAppPlus folder in the plugins folder of your BepInEx profile.
+<img width="511" height="457" alt="image" src="https://github.com/user-attachments/assets/37ef87f8-9c1c-4698-ac68-38b84b5b2c41" />
+
+<img width="928" height="575" alt="image" src="https://github.com/user-attachments/assets/0715d9c5-8de9-4ef3-83a8-117ef3ab1b8f" />
+
+
+After running the game once you can add custom songs in the Songs folder!
+
+<img width="926" height="569" alt="image" src="https://github.com/user-attachments/assets/5af79ff8-3141-4c9d-b05c-cf272f6f0e23" />
+
+—No need to close the game when adding new tracks ! But do consider reopening the music app so the playlist slots refresh properly.
+
+Formats allowed:
+
+.aif", ".aiff", ".flac", ".it", ".mod", ".mp2", ".mp3", ".ogg", ".s3m", ".wav", ".xm
