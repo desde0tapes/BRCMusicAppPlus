@@ -14,3 +14,7 @@ Adds the following features!:
 —✰ A new Now Playing screen with the Artwork of your track!<br>
 —✰ Artworks in all your tracks of your playlist!<br>
 —✰ Ability to hide the original tracks of the game!<br>
+
+## REQUIREMENTS:
+
+**— Not compatible with BombRushRadio !**
