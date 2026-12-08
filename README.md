@@ -15,7 +15,7 @@ Adds the following features!:
 —✰ A new Now Playing screen with the Artwork of your track!<br>
 —✰ Artworks in all your tracks of your playlist!<br>
 —✰ Ability to hide the original tracks of the game!<br>
-—✰ Customizable Backdrop image in the Now Playing screen!
+—✰ Customizable Backdrop image in the Now Playing screen!<br>
 —✰ Unicode / UTF-8 Supported Character Encoding ! The original bug of foreign characters showing as □ not found gets fixed accepting all languages' characters!
 
 ## REQUIREMENTS:
