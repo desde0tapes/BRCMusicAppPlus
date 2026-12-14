@@ -4,7 +4,7 @@
 
 
 
-Custom songs music player for the Bomb Rush Cyberfunk phone music app. Songs load lazily from a live folder instead of on stage load. 
+Upgraded version of the nusic app from BombRush Cyberfunk. Custom Songs load lazily from a live folder instead of on stage load plus QOLs and artwork compatibility. 
 
 <img width="368" height="527" alt="katrmkmn3ak" src="https://github.com/user-attachments/assets/1642472e-6385-4e7d-a557-e153a2edc236" />
 
