@@ -42,6 +42,6 @@ After running the game once you can add custom songs in the Songs folder!
 
 To rewind a song from the beginning, tap twice RIGHT on the D-Pad on the Now Playing screen.
 
-Formats allowed:
+## Formats allowed:
 
 .aif, ".aiff, ".flac, ".it, ".mod, ".mp2, ".mp3, ".ogg, ".s3m, ".wav, ".xm
