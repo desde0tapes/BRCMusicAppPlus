@@ -18,7 +18,7 @@ Adds the following features!:
 —✰ Customizable Backdrop image in the Now Playing screen!<br>
 —✰ Unicode / UTF-8 Supported Character Encoding ! The original bug of foreign characters showing as □ not found gets fixed accepting all languages' characters!<br>
 —✰ Unfocused Auto-Playing ! Music no longer stops if BombRush Cyberfunk window its minimized.<br>
-—✰ Control / D-Pad controls like Pause, Play and Rewind the current song.
+—✰ Transport / D-Pad controls like Pause, Play and Rewind the current song.
 
 ## REQUIREMENTS:
 
