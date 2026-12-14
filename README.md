@@ -18,6 +18,7 @@ Adds the following features!:
 —✰ Customizable Backdrop image in the Now Playing screen!<br>
 —✰ Unicode / UTF-8 Supported Character Encoding ! The original bug of foreign characters showing as □ not found gets fixed accepting all languages' characters!<br>
 —✰ Unfocused Auto-Playing ! Music no longer stops if BombRush Cyberfunk window its minimized.
+—✰ Control / D-Pad controls like Pause, Play and Rewind the current song.
 
 ## REQUIREMENTS:
 
@@ -36,6 +37,10 @@ After running the game once you can add custom songs in the Songs folder!
 <img width="926" height="569" alt="image" src="https://github.com/user-attachments/assets/5af79ff8-3141-4c9d-b05c-cf272f6f0e23" />
 
 —No need to close the game when adding new tracks ! But do consider reopening the music app so the playlist slots refresh properly.
+
+## D-Pad Control for Rewind
+
+To rewind a song from the beginning, tap twice RIGHT on the D-Pad on the Now Playing screen.
 
 Formats allowed:
 
